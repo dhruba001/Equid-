@@ -1,29 +1,36 @@
-# Equid: Unified Personal Finance & Expense Splitter
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-Equid is a highly automated, personal finance tracking tool designed to combine flawless group expense splitting (like Splitkaro) with holistic personal income tracking.
+## Getting Started
 
-## Core Value Proposition
-While most apps either function strictly as personal budget trackers OR group bill splitters, **Equid does both.** You can log a salary payment, then immediately split a grocery bill with flatmates, mapping it all to a single, unified financial profile.
+First, run the development server:
 
----
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-## 🚀 Key Features
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-### Advanced Finance Management (Income & Expenses)
-*   **Income Tracking**: Add and track incoming sources of money (salary, side hustles, cash gifts) alongside expenses to maintain an accurate net balance.
-*   **Item-Wise Splitting**: Split bills based on individual items consumed (e.g., specific food items at a restaurant) for exact fairness.
-*   **Flexible Splitting**: Standard splitting by equal shares, exact mathematical amounts, or percentages.
-*   **Multi-User & Group Support**: Organize friends into groups (e.g., "Apartment", "Goa Trip") with group-level tracking.
-*   **Automation Focus**: Capabilities to integrate SMS, UPI notifications, and OCR for bill parsing to instantly track expenditures.
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-### Profiles & UI Customization
-*   **User Profiles**: Manage a custom display photo, handle, and display name.
-*   **Theme Engine**: Built-in support for multiple app themes, specifically robust Dark Mode and Light (White) Mode.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
----
+## Learn More
 
-## Architecture & Technology
-**Stack**: [TBD - Pending final decision between Flutter / React Native / React Web]
-**Backend Services**: Supabase (PostgreSQL, Relational Sync, OTP Auth)
+To learn more about Next.js, take a look at the following resources:
 
-The codebase strictly adheres to a **Modular Feature-First Architecture**. This allows new capabilities (like an AI parser, or specific automation modules) to be added or safely removed without destabilizing core modules like Auth or the Dashboard.
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
